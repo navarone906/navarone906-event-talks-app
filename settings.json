@@ -1,0 +1,15 @@
+{
+"telemetry": {
+  "enabled": true,
+  "target": "gcp",
+  "otlpEndpoint": "http://${EXTERNAL_IP}:4318",
+  "otlpProtocol": "http",
+  "logPrompts": true,
+  "useCollector": true
+  },
+  "mcpServers": {
+    "server_name_1": {},
+    "server_name_2": {},
+    "server_name_n": {}
+ }
+}
